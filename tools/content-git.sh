@@ -10,7 +10,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 G=(git --git-dir=.git-content --work-tree=.)
-CONTENT=(source transcript plan bible episodes)
+CONTENT=(source transcript plan bible episodes .github)
 EXCLUDE=(':(exclude,glob)**/*.mp4' ':(exclude,glob)**/*.webm' ':(exclude,glob)**/*.wav' ':(exclude,glob)**/*.mp3'
          ':(exclude,glob)episodes/*/img*/**' ':(exclude,glob)episodes/*/vid/**' ':(exclude,glob)episodes/*/out/**')
 
